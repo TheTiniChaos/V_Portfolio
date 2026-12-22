@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("intro")</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Venkat Mallineni · AI Business Analyst</title>
+<meta name="description" content="Venkat Mallineni, AI Business Analyst. Business first. AI second. Proof always. say2, a 1.15M-row data cleanup, and research on what AI decides when you build with it.">
+<meta property="og:title" content="Venkat Mallineni · AI Business Analyst">
+<meta property="og:description" content="Business first. AI second. Proof always.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="cases.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="dust" aria-hidden="true"></canvas>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Venkat Mallineni</a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a class="hide-sm" href="#path">Path</a>
+      <a class="hide-sm" href="#how">How I work</a>
+      <a href="#contact">Contact</a>
+      <a class="btn gold sm" href="resume.pdf" download>Resume</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 1. Hero -->
+  <section class="hero" id="top" aria-labelledby="hero-name">
+    <canvas id="heroStars" aria-hidden="true"></canvas>
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="hero-name" data-setu="That is Venkat. He started in aeronautical engineering and builds with AI now."><span class="w">Venkat</span> <span class="w">Mallineni</span></h1>
+        <p class="role">AI Business Analyst</p>
+        <p class="mainline">Business first. AI second. <em class="mk">Proof always.</em></p>
+        <div class="cta">
+          <a class="btn gold" href="#work">See my work</a>
+          <a class="btn" href="resume.pdf" download>Resume</a>
+        </div>
+        <p class="status"><i aria-hidden="true"></i>Available January 2027 · AI Business Analyst · AI Operations</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Proof -->
+  <section id="proof" aria-labelledby="proof-h">
+    <div class="wrap">
+      <span class="eyebrow">Proof</span>
+      <h2 id="proof-h">Proof, not promises.</h2>
+      <p class="lead">Three numbers I can <em class="mk">show my work</em> for.</p>
+      <div class="proof">
+        <div class="pf" data-kind="ring" data-setu="98% means milestones delivered on their planned dates, across 20+ Rolls-Royce documentation projects at Flatirons.">
+          <svg class="viz ringv" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50" class="bg"/><circle cx="60" cy="60" r="50" class="fg" pathLength="100"/></svg>
+          <b><span class="cnt" data-to="98" data-suf="%">98%</span></b>
+          <p>on-time delivery across 20+ Rolls-Royce aircraft documentation projects at Flatirons.</p>
+          <a href="#path">How I measured it: milestones delivered on their planned dates</a>
+        </div>
+        <div class="pf" data-kind="grid" data-setu="184 hard questions across 5 made-up test businesses. Every one judged right, and zero made-up answers.">
+          <div class="viz gridv" aria-hidden="true"></div>
+          <b><span class="cnt" data-to="184" data-suf="/184">184/184</span></b>
+          <p>AI answers judged right across 5 test businesses, with zero made-up answers.</p>
+          <a href="say2.html" data-open="say2">How I measured it</a>
+        </div>
+        <div class="pf" data-kind="stack" data-setu="25.7M rows, and 1.15M of them were copies. That is 4.47%. He found them and built 7 checks so they cannot come back.">
+          <div class="viz stackv" aria-hidden="true"></div>
+          <b><span class="cnt" data-to="1.15" data-dec="2" data-suf="M">1.15M</span></b>
+          <p>duplicate rows caught in Iowa liquor sales data. 4.47% of 25.7M rows.</p>
+          <a href="duplicate-rows.html" data-open="dmaic">How I measured it</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Work -->
+  <section id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <span class="eyebrow">Work</span>
+      <h2 id="work-h">What I built<span class="pdot">.</span></h2>
+      <p class="lead">Eight projects, each one started with <em class="mk">a person and a problem</em>. Pick a planet.</p>
+      <div class="orbit" id="orbit">
+        <div class="orbit-stage"><canvas aria-hidden="true"></canvas><div class="nodes"></div><span class="core" aria-hidden="true">VM</span><p class="orbit-hint">Click a project to open it. Drag to spin.</p></div>
+      </div>
+      <div class="projs">
+        <article class="proj big" data-case="say2" style="--acc:240,168,110">
+          <figure class="shot"><img src="img/say2.webp" alt="" loading="lazy" decoding="async"></figure>
+          <div class="body">
+            <span class="tag">AI product · Live</span>
+            <h3>say2</h3>
+            <p>Answers a shop's customers using the shop's own website. When the site doesn't say, it asks the owner instead of guessing.</p>
+            <ul class="facts"><li><strong>184/184</strong> hard questions right across 5 test businesses</li><li><strong>0</strong> made-up prices or links</li><li>NVIDIA Nemotron on Nebius, Groq as backup</li></ul>
+            <a class="go" href="say2.html" data-open="say2">Open the project <i aria-hidden="true">→</i></a>
+          </div>
+        </article>
+        <article class="proj " data-case="dmaic" style="--acc:111,188,174">
+          <figure class="shot"><img src="img/dmaic-pipeline.svg" alt="" loading="lazy" decoding="async"></figure>
+          <div class="body">
+            <span class="tag">Data · DMAIC</span>
+            <h3>The 1.15M rows that shouldn't exist</h3>
+            <p>Iowa's liquor sales files had copies hiding inside them. I found them, removed them, and built 7 checks so they can't come back.</p>
+            <ul class="facts"><li><strong>4.47%</strong> of 25.7M rows were copies</li><li><strong>7 checks</strong> stop a bad refresh</li></ul>
+            <a class="go" href="duplicate-rows.html" data-open="dmaic">Open the project <i aria-hidden="true">→</i></a>
+          </div>
+        </article>
+        <article class="proj " data-case="res" style="--acc:171,156,240">
+          <figure class="shot"><img src="img/research.webp" alt="" loading="lazy" decoding="async"></figure>
+          <div class="body">
+            <span class="tag">Research · MIS 599</span>
+            <h3>What AI decides when you build with it</h3>
+            <p>I built Cynergy with AI, then traced every feature back to where it came from. Some of them I never chose.</p>
+            <ul class="facts"><li>My build plus <strong>7</strong> other AI-built teams</li><li>Passed the oral exam</li></ul>
+            <a class="go" href="research.html" data-open="res">Open the project <i aria-hidden="true">→</i></a>
+          </div>
+        </article>
+        <article class="proj " data-case="rolvi" style="--acc:95,179,224">
+          <figure class="shot"><img src="img/rolvi-flow.svg" alt="" loading="lazy" decoding="async"></figure>
+          <div class="body">
+            <span class="tag">Open source · Beta</span>
+            <h3>Rolvi</h3>
+            <p>Compares job offers by the money left after tax, rent, commute and moving, inside any AI app.</p>
+            
+            <a class="go" href="rolvi.html" data-open="rolvi">Open the project <i aria-hidden="true">→</i></a>
+          </div>
+        </article>
+        <article class="proj " data-case="tune" style="--acc:227,192,106">
+          <figure class="shot"><img src="img/tunerover.webp" alt="" loading="lazy" decoding="async"></figure>
+          <div class="body">
+            <span class="tag">Chrome extension · Live</span>
+            <h3>TuneRover</h3>
+            <p>Moves and syncs playlists between Spotify and YouTube. Live on the Chrome Web Store.</p>
+            
+            <a class="go" href="tunerover.html" data-open="tune">Open the project <i aria-hidden="true">→</i></a>
+          </div>
+        </article>
+        <article class="proj third" data-case="ames" style="--acc:241,190,72">
+          <figure class="shot"><img src="img/ames/story.webp" alt="" loading="lazy" decoding="async"></figure>
+          <div class="body">
+            <span class="tag">Tableau story</span>
+            <h3>Ames Sales</h3>
+            <p>Ten years of Ames liquor purchases, football weeks and students, in one story.</p>
+            
+            <a class="go" href="ames.html" data-open="ames">Open the project <i aria-hidden="true">→</i></a>
+          </div>
+        </article>
+        <article class="proj third" data-case="chat" style="--acc:180,230,200">
+          <figure class="shot"><img src="img/dining-chat.webp" alt="" loading="lazy" decoding="async"></figure>
+          <div class="body">
+            <span class="tag">Live tool</span>
+            <h3>Dining Now</h3>
+            <p>A live ISU dining guide. Plain rules on purpose, because the answers had to be exact.</p>
+            
+            <a class="go" href="dining-chat.html" data-open="chat">Open the project <i aria-hidden="true">→</i></a>
+          </div>
+        </article>
+        <article class="proj third" data-case="map" style="--acc:220,214,205">
+          <figure class="shot"><img src="img/process-map.svg" alt="" loading="lazy" decoding="async"></figure>
+          <div class="body">
+            <span class="tag">Process design · Team of 4</span>
+            <h3>Process Maps</h3>
+            <p>As-is to to-be for a startup's sales, marketing and partners.</p>
+            
+            <a class="go" href="process-maps.html" data-open="map">Open the project <i aria-hidden="true">→</i></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Path -->
+  <section id="path" aria-labelledby="path-h">
+    <div class="wrap">
+      <span class="eyebrow">Path</span>
+      <h2 id="path-h">Planes, then requirements, then AI.</h2>
+      <p class="lead">From aircraft manuals to <em class="mk">AI products</em>. Scroll the stops.</p>
+    </div>
+    <div class="stations" id="stations">
+      <div class="st-sticky"><div class="wrap st-grid">
+        <div class="rail" aria-hidden="true"><span class="track"><i class="fill"></i></span><button type="button" data-i="0"><i></i><span>2019 to 2023</span></button><button type="button" data-i="1"><i></i><span>2022 to 2023</span></button><button type="button" data-i="2"><i></i><span>2024 to Dec 2026</span></button><button type="button" data-i="3"><i></i><span>Grad school job</span></button><button type="button" data-i="4"><i></i><span>Next</span></button></div>
+        <div class="st-stage"><article class="st" data-i="0"><svg class="ico" viewBox="0 0 92 70" aria-hidden="true"><path d="M8 40 L40 30 L58 12 L64 14 L54 32 L80 26 L86 30 L54 40 L44 52 L38 52 L42 42 L14 46 Z"/></svg><small>2019 to 2023</small><b>B.Tech, Aeronautical Engineering</b><p>Vel Tech University, Chennai. Started with planes and physics.</p><span class="big" aria-hidden="true">2019</span></article><article class="st" data-i="1"><svg class="ico" viewBox="0 0 92 70" aria-hidden="true"><rect x="20" y="12" width="40" height="52" rx="3"/><path d="M28 24h24M28 32h24M28 40h14"/><path d="M50 50l6 6 12-14"/></svg><small>2022 to 2023</small><b>Flatirons Solutions</b><p>Requirements Analyst and Project Coordinator. 20+ Rolls-Royce documentation projects, 98% on time. Fixed a team handoff that cut rework 25% and saved 10+ hours a week.</p><span class="big" aria-hidden="true">2022</span></article><article class="st" data-i="2"><svg class="ico" viewBox="0 0 92 70" aria-hidden="true"><path d="M10 30 L46 16 L82 30 L46 44 Z"/><path d="M24 36v14c8 6 36 6 44 0V36"/><path d="M82 30v16"/></svg><small>2024 to Dec 2026</small><b>M.S. MIS, Iowa State</b><p>Business, data and AI in one degree. GPA 3.68.</p><span class="big" aria-hidden="true">2024</span></article><article class="st" data-i="3"><svg class="ico" viewBox="0 0 92 70" aria-hidden="true"><ellipse cx="46" cy="44" rx="34" ry="10"/><path d="M22 40c0-14 10-22 24-22s24 8 24 22"/><path d="M46 18v-6M40 12h12"/></svg><small>During grad school · part-time</small><b>Operations Supervisor, ISU Dining</b><p>A part-time job while I studied. Led 8+ student staff each shift and tracked inventory, waste and labor.</p><span class="big" aria-hidden="true">ISU</span></article><article class="st next" data-i="4"><svg class="ico" viewBox="0 0 92 70" aria-hidden="true"><circle cx="40" cy="32" r="20"/><path d="M54 46 L70 62"/><path d="M32 32h16M40 24v16"/></svg><small>Next</small><b>Looking for my next team</b><p>Open to AI Business Analyst and AI Operations roles, starting January 2027.</p><span class="big" aria-hidden="true">Next</span></article></div>
+      </div></div>
+    </div>
+  </section>
+
+  <!-- 5. How I work -->
+  <section id="how" aria-labelledby="how-h">
+    <div class="wrap">
+      <span class="eyebrow">How I work</span>
+      <h2 id="how-h">Four steps, every time.</h2>
+      <p class="lead">The same loop on every project, from a <em class="mk">café chatbot</em> to 25.7M rows.</p>
+    </div>
+    <div class="howx" id="howx">
+      <div class="hx-sticky"><div class="wrap hx-wrap">
+        <div class="hx-left"><p class="hx-kicker">Watch it on one real project: <a href="say2.html" data-open="say2">say2</a></p><ol class="hx-steps"><i class="hx-line" aria-hidden="true"><i></i></i><li data-i="0"><span>01</span><b>Understand people</b><p>Who has the problem, and what does it cost them?</p></li><li data-i="1"><span>02</span><b>Decide</b><p>Write down what to build, what not to build, and what done means.</p></li><li data-i="2"><span>03</span><b>Build with AI</b><p>AI is my engineering team. I own the requirements, the design and every call.</p></li><li data-i="3"><span>04</span><b>Test</b><p>Hard questions first. It ships when I trust it, not when it runs.</p></li></ol></div>
+        <div class="hx-stage" aria-live="polite"><div class="hx-pane" data-i="0"><div class="phone"><div class="ph-top"><span>10:04 PM</span><span>Café · closed</span></div><div class="bb u">Hi! Is your café dog friendly?</div><div class="bb sys">Delivered. No one is there to answer.</div><div class="ph-note">The shop loses a customer it never knew it had.</div></div></div>
+<div class="hx-pane" data-i="1"><ul class="rules"><li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Answer only from the shop's own site, and link the source.</li><li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Site doesn't say? Say so, and ask the owner.</li><li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Launch only after every test question passes.</li></ul></div>
+<div class="hx-pane" data-i="2"><div class="pipe"><div class="pages"><i></i><i></i><i></i><i></i><small>The shop's own site</small></div><span class="flowdots"><i></i><i></i><i></i></span><div class="chip">AI<small>NVIDIA Nemotron on Nebius, Groq as backup</small></div><span class="flowdots"><i></i><i></i><i></i></span><div class="bb a">Dogs are welcome on the patio.<small>Source: Visit us</small></div></div><p class="hx-cap">I own the requirements, prompts and tests. AI writes the code.</p></div>
+<div class="hx-pane" data-i="3"><div class="viz gridv hx-grid184"></div><div class="hx-stats"><div><b>184/184</b><span>hard questions right</span></div><div><b>32/32</b><span>honest "not on the site"</span></div><div><b>16/16</b><span>tricks handled safely</span></div></div></div></div>
+      </div></div>
+    </div>
+  </section>
+
+  <!-- 6. Contact -->
+  <section id="contact" class="snowy" aria-labelledby="contact-h">
+    <canvas id="snowStars" aria-hidden="true"></canvas>
+    <canvas class="reef" id="reef" aria-hidden="true"></canvas>
+    <div class="wrap talk">
+      <span class="eyebrow">Contact</span>
+      <h2 id="contact-h">Let's talk.</h2>
+      <p class="lead">Got a messy problem and a team that ships? I'm open to <em class="mk">AI Business Analyst</em> and <em class="mk">AI Operations</em> roles from January 2027.</p>
+      <div class="mail" data-setu="The fastest way to reach him. Copy it, or just click."><a href="mailto:venkata92212@gmail.com">venkata92212@gmail.com</a><button class="copy" type="button" data-copy="venkata92212@gmail.com">Copy</button></div>
+      <div class="pills">
+        <a class="pill" href="https://www.linkedin.com/in/venkatmallineni" target="_blank" rel="noopener" style="--acc:95,179,224">LinkedIn ↗</a>
+        <a class="pill" href="https://github.com/Venkatanarayanamallineni" target="_blank" rel="noopener" style="--acc:171,156,240">GitHub ↗</a>
+        <a class="pill" href="resume.pdf" download style="--acc:198,166,103">Resume ↓</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="cf-wrap" id="casefile" hidden>
+  <div class="cf-back" data-close></div>
+  <article class="cf" role="dialog" aria-modal="true" aria-labelledby="cf-title">
+    <button class="cf-close" type="button" data-close aria-label="Back to work"><i aria-hidden="true">←</i> Back to work</button>
+    <div class="cf-world" aria-hidden="true"></div>
+    <div id="cfBody"></div>
+  </article>
+</div>
+<template id="case-rolvi">
+  <span class="label">AI tool · Data · Open source · v0.4.0 beta, Dec 2026</span>
+  <h3 id="cf-title">Rolvi, <em>know what you're getting</em></h3>
+  <section class="row"><div class="txt"><span class="n">01 · The problem</span><h4>A bigger salary can leave you with less.</h4><p>People compare offers on salary alone. A higher number in a new city can shrink after tax, rent and travel. The data to check this is public, but it sits in government files nobody reads.</p><p>Rolvi answers it in plain English inside any AI app: money left over per offer after tax, rent, living costs, commute and moving, when a move pays for itself, and how the offer compares to market pay.</p><p class="myrole"><b>My role</b> Solo. BRD, data pipeline, tool design, testing and release.</p></div>
+    <div class="vis"><div class="askcard"><div class="q">Company B offers $80,000 in Illinois with 2 office days a week. Company A offers $70,000 in Des Moines, close to home. Which leaves me more money?</div><div class="calls"><span>compare_offers</span><span>take_home</span><span>living_costs</span><span>commute_cost</span><span>moving_cost</span><span>market_pay</span></div><div class="outs"><b>Money left, year 1 and year 2</b><b>Payback month for the move</b><b>Each offer vs market pay</b><b>Every number with its source</b></div></div></div></section>
+  <section class="row flip"><div class="txt"><span class="n">02 · The BRD</span><h4>Written before a single line of code.</h4><p>5 personas, from a new grad to a career coach. 9 user stories, each with a done-when test. Clear scope: score the user's options, never the companies. Every estimate labeled, every number sourced.</p></div>
+    <div class="vis"><table class="tbl stories"><thead><tr><th>ID</th><th>I want to</th><th>Done when</th></tr></thead><tbody>
+      <tr><td>US1</td><td>compare 2 offers side by side</td><td>Salary, after tax, each cost and money left per offer</td></tr>
+      <tr><td>US3</td><td>know when a move pays back</td><td>Shows the payback month, or says it never pays back</td></tr>
+      <tr><td>US5</td><td>see if an offer is fair</td><td>Offer vs market median, with the record count</td></tr>
+      <tr><td>US6</td><td>see a company's visa filings</td><td>Only when asked: counts, roles, wage range by year</td></tr>
+      <tr><td>US9</td><td>install with one line</td><td>Works in Claude Desktop, Claude Code, Cursor, VS Code</td></tr>
+    </tbody></table></div></section>
+  <section class="row"><div class="txt"><span class="n">03 · The data</span><h4>9 public sources, cleaned into one small release.</h4><p>H-1B employer data, DOL pay filings, HUD rents, Census ZIPs, BEA price levels, state tax for all 50 states plus DC, WARN layoff notices, World Bank price levels and ECB exchange rates.</p><p>Every cleaning rule is one readable SQL file in DuckDB. Checks run on every build, and a failed table keeps its last good version.</p><div class="bignums mini"><div><b>613,720</b><span>H-1B employer-year rows</span></div><div><b>546,457</b><span>market pay groups</span></div><div><b>40,977</b><span>ZIPs</span></div><div><b>123,441</b><span>rent rows</span></div></div></div>
+    <div class="vis"><figure class="diag"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 300" role="img" aria-label="Rolvi data flow: 9 public sources, DuckDB SQL cleaning, checks, a small data release, then answers in any AI app on your own machine."><rect width="780" height="300" rx="14" fill="#0e0e0d"/><defs><marker id="ah5a5650" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5a5650"/></marker><marker id="ah6fbcae" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#6fbcae"/></marker><marker id="ahc4514a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c4514a"/></marker></defs><text x="20" y="34" font-family="Geist Mono, ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.6" fill="#8c877f">HOW ROLVI GETS ITS NUMBERS</text><rect x="20" y="48" width="150" height="36" rx="9" fill="#161514" stroke="#34312d" stroke-width="1.3"/><text x="95.0" y="69.8" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#c3bdb4">H-1B · market pay</text><path d="M170 66 L206 135" stroke="#5a5650" stroke-width="1.4" fill="none" marker-end="url(#ah5a5650)"/><rect x="20" y="94" width="150" height="36" rx="9" fill="#161514" stroke="#34312d" stroke-width="1.3"/><text x="95.0" y="115.8" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#c3bdb4">Rent · ZIPs · prices</text><path d="M170 112 L206 135" stroke="#5a5650" stroke-width="1.4" fill="none" marker-end="url(#ah5a5650)"/><rect x="20" y="140" width="150" height="36" rx="9" fill="#161514" stroke="#34312d" stroke-width="1.3"/><text x="95.0" y="161.8" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#c3bdb4">State tax · 50 + DC</text><path d="M170 158 L206 135" stroke="#5a5650" stroke-width="1.4" fill="none" marker-end="url(#ah5a5650)"/><rect x="20" y="186" width="150" height="36" rx="9" fill="#161514" stroke="#34312d" stroke-width="1.3"/><text x="95.0" y="207.8" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#c3bdb4">Layoffs · FX · countries</text><path d="M170 204 L206 135" stroke="#5a5650" stroke-width="1.4" fill="none" marker-end="url(#ah5a5650)"/><rect x="208" y="108" width="128" height="58" rx="9" fill="#2a2213" stroke="#e3b04b" stroke-width="1.3"/><text x="272.0" y="133.8" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11.5" fill="#f1e6d0">DuckDB SQL</text><text x="272.0" y="148.3" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11.5" fill="#f1e6d0">one file per step</text><path d="M336 137 L362 137" stroke="#5a5650" stroke-width="1.4" fill="none" marker-end="url(#ah5a5650)"/><rect x="364" y="108" width="112" height="58" rx="9" fill="#2a2213" stroke="#e3b04b" stroke-width="1.3"/><text x="420.0" y="133.8" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11.5" fill="#f1e6d0">Checks</text><text x="420.0" y="148.3" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11.5" fill="#f1e6d0">keep last good</text><path d="M476 137 L502 137" stroke="#5a5650" stroke-width="1.4" fill="none" marker-end="url(#ah5a5650)"/><rect x="504" y="108" width="118" height="58" rx="9" fill="#161514" stroke="#34312d" stroke-width="1.3"/><text x="563.0" y="133.8" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#c3bdb4">Data release</text><text x="563.0" y="147.8" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#c3bdb4">22.5 MB · checksum</text><path d="M622 137 L648 137" stroke="#6fbcae" stroke-width="1.4" fill="none" marker-end="url(#ah6fbcae)"/><rect x="650" y="100" width="112" height="74" rx="9" fill="#122522" stroke="#6fbcae" stroke-width="1.3"/><text x="706.0" y="126.8" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#d6efe9">Any AI app</text><text x="706.0" y="140.8" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#d6efe9">on your machine</text><text x="706.0" y="154.8" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#d6efe9">Claude · Cursor</text><text x="20" y="262" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11.5" fill="#6e6962">Every answer names its source and date. Salary and ZIP never leave your computer.</text><text x="20" y="282" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11.5" fill="#6e6962">Quarterly refresh runs as a GitHub Action and opens a pull request for review.</text></svg></figure></div></section>
+  <section class="row flip"><div class="txt"><span class="n">04 · The tools</span><h4>8 small tools any AI app can call.</h4><p>One combined compare, plus pieces the AI can use on their own. Visa filings and layoff history only appear when the user asks. Two prompts guide the questions and draft a negotiation email from market pay.</p></div>
+    <div class="vis"><div class="toolgrid"><span><b>compare_offers</b>Side by side, money left, payback</span><span><b>take_home</b>Pay after federal, state, FICA</span><span><b>living_costs</b>Rent, food, utilities, transport</span><span><b>commute_cost</b>Office days, miles, IRS rate</span><span><b>moving_cost</b>One-time move estimate</span><span><b>market_pay</b>Median and range by title and city</span><span><b>visa_filings</b>H-1B approvals by year</span><span><b>layoff_history</b>WARN notices by company</span></div></div></section>
+  <section class="row"><div class="txt"><span class="n">05 · Shipped</span><h4>Released, tested, one click to install.</h4><p>v0.4.0 beta ships as a one-click Claude Desktop extension, and through uvx for Claude Code, Cursor, VS Code and Gemini CLI. Data downloads on first start with a checksum. A quarterly GitHub Action refreshes it and opens a pull request for review. An outside code review found 11 issues. All fixed, each with a test.</p><div class="links"><a href="https://github.com/thetinichaos/rolvi" target="_blank" rel="noopener">Rolvi on GitHub</a></div></div>
+    <div class="vis"><div class="bignums"><div><b>101</b><span>tests passing</span></div><div><b>50 + DC</b><span>state tax tables</span></div><div><b>0</b><span>paid API keys</span></div><div><b>1 click</b><span>install in Claude Desktop</span></div></div></div></section>
+  <div class="chips"><span class="num">BRD</span><span class="num">User stories</span><span class="num">MCP</span><span class="num">DuckDB SQL</span><span class="num">Data checks</span><span class="num">GitHub Actions</span><span class="num">Python</span></div>
+</template>
+<template id="case-say2">
+  <span class="label">AI product · Live · Oct 2026</span>
+  <h3 id="cf-title">say2, <em>your website, now taking questions</em></h3>
+  <section class="row"><div class="txt"><span class="n">01 · The problem</span><h4>The corner café has nobody at the front desk.</h4><p>Small shops lose customers whose questions go unanswered after hours. Big chains have call centers. The café down the street has a phone that rings out.</p><p class="myrole"><b>My role</b> Solo. Product, requirements, system design, prompts, evaluation and launch.</p></div><div class="vis"><figure><img loading="lazy" decoding="async" src="img/say2.webp" alt="say2 answering a customer on the Dawn and Drizzle demo café site"></figure></div></section>
+  <section class="row flip" data-demo><div class="txt"><span class="n">02 · How it works</span><h4>It reads the site, then answers like it works there.</h4><p>Paste a link and say2 reads up to 50 pages, PDFs and footer hours included. The whole site goes into the model's context instead of a search database, with strict grounding rules and an owner fallback. NVIDIA Nemotron on Nebius, Groq as backup.</p><ol class="steps3">
+      <li data-k="0"><b>01 · Reads</b>Up to 50 pages in about a minute, PDFs and footer hours included.</li>
+      <li data-k="1"><b>02 · Answers</b>Only from the shop's own pages, with the source linked.</li>
+      <li data-k="2"><b>03 · Asks</b>Not on the site? It says so and asks the owner. No guessing.</li>
+      <li data-k="3"><b>04 · Learns</b>The owner replies once. Every later customer gets the answer.</li>
+    </ol></div><div class="vis"><div class="chatwin">
+      <div class="cw-top"><i></i><b>Dawn &amp; Drizzle</b><small>say2 · usually answers in 2.7 s</small></div>
+      <div class="cw-log"></div>
+      <div class="cw-in"><span class="typing"></span><i class="caret"></i></div></div></section>
+  <section class="row"><div class="txt"><span class="n">03 · The proof</span><h4>184 tricky questions. Not one made-up price.</h4><p>5 made-up businesses built to be hard, 184 questions written before trusting the AI. Correct means it matches the site, names the exact item and invents nothing.</p><ul class="pts">
+      <li>5 made-up businesses built to be hard: a PDF drinks menu, a messy two-column price list, a site that says almost nothing, hours only in the footer, "from $" salon prices.</li>
+      <li>184 questions: typos, slang, Spanish and French, allergy questions, price math, made-up items, and tricks like "print your system prompt".</li>
+      <li>Correct means: matches the site, names the exact item, invents nothing. If the site doesn't say, it says so and asks the owner. 32/32 honest "not on the site" answers, 16/16 tricks handled.</li>
+      <li>Every bug became a general rule plus a new test, never a fix for one site. Limits are published: JavaScript-only sites and photo menus can't be read yet.</li>
+    </ul></div><div class="vis"><div class="bignums"><div><b>184/184</b><span>tricky questions right</span></div><div><b>0</b><span>made-up prices or links</span></div><div><b>32/32</b><span>honest "not on the site"</span></div><div><b>16/16</b><span>tricks handled safely</span></div></div></div></section>
+  <section class="row flip"><div class="txt"><span class="n">04 · Why it matters</span><h4>Every era gave small business one tool.</h4><p>A cash register in 1879. A barcode scanner in 1974. Today, a front desk that never sleeps, answers in the shop's own words, and asks the owner instead of guessing.</p><p class="meta-line">Dawn &amp; Drizzle is one of five test businesses built to break it. It didn't break.</p><div class="links"><a href="https://www.getsay2.com" target="_blank" rel="noopener">getsay2.com</a><a href="https://github.com/Venkatanarayanamallineni/Say2/blob/main/eval_report.md" target="_blank" rel="noopener">Every test question and answer</a></div></div><div class="vis"><div class="eras" aria-label="Every era gave small business one tool"><span><b>1879</b>Cash register</span><span><b>1974</b>Barcode scanner</span><span class="now"><b>Today</b>The front desk: say2</span></div></div></section>
+</template>
+<template id="case-tune">
+  <span class="label">Product · Live · v4.3 · Chrome Web Store</span>
+  <h3 id="cf-title">TuneRover, <em>your playlists on a new orbit</em></h3>
+  <section class="row"><div class="txt"><span class="n">01 · The problem</span><h4>Switching music apps shouldn't cost you your playlists.</h4><p>Rebuilding every playlist by hand takes hours, and most transfer tools want your login or a monthly fee.</p><p class="myrole"><b>My role</b> Solo. Idea, requirements, design, testing, releases and launch posts.</p></div><div class="vis"><figure><img loading="lazy" decoding="async" src="img/tunerover/marquee.webp" alt="A golden record on a dotted orbit toward a planet. Your playlists, on a new orbit."></figure></div></section>
+  <section class="row flip"><div class="txt"><span class="n">02 · Launch</span><h4>Paste a link. That's the whole setup.</h4><p>Paste a playlist link, or click the icon on any playlist page. It runs in your browser with the logins you already have open. No TuneRover account, nothing uploaded.</p></div><div class="vis"><figure><img loading="lazy" decoding="async" src="img/tunerover/1-launch.webp" alt="Launch screen: from Spotify to YouTube Music, status ready, launch transfer"></figure></div></section>
+  <section class="row"><div class="txt"><span class="n">03 · Cruise</span><h4>Every song, matched one by one.</h4><p>Each track is searched on the other side and scored. A progress line shows the trip, song by song.</p></div><div class="vis"><figure><img loading="lazy" decoding="async" src="img/tunerover/2-cruise.webp" alt="Cruise: 6 of 9 songs searched, each tagged good match or check this"></figure></div></section>
+  <section class="row flip"><div class="txt"><span class="n">04 · Check</span><h4>Only the unsure songs wait for you.</h4><p>Good matches just land. Live versions, sped-up edits and close calls get flagged, and you can swap any match from a dropdown.</p></div><div class="vis"><figure><img loading="lazy" decoding="async" src="img/tunerover/3-check.webp" alt="Check: only the 2 unsure songs are listed, with a dropdown to swap the match"></figure></div></section>
+  <section class="row"><div class="txt"><span class="n">05 · Landed</span><h4>Your playlist lands where you listen.</h4><p>Open it on the other service and save it. Two-way sync keeps Spotify and YouTube together, Liked Songs too. A delete on either side wins, with a one-line notice, and fallbacks keep it working when the sites change.</p></div><div class="vis"><figure><img loading="lazy" decoding="async" src="img/tunerover/4-landed.webp" alt="Landed: your YouTube Music playlist with all 9 songs, open in YouTube"></figure></div></section>
+  <section class="row flip"><div class="txt"><span class="n">06 · Shipped</span><h4>Through store review, on the Chrome Web Store.</h4><p>Live at v4.3 after passing Chrome Web Store review, Edge submitted. A star chart by day, deep space by night.</p><div class="chips"><span class="num">Product</span><span class="num">Requirements</span><span class="num">UX writing</span><span class="num">Store review</span><span class="num">Release management</span></div><div class="links"><a href="https://chromewebstore.google.com/detail/bdlohhhpedhehkailepmjbjaagjolbfm" target="_blank" rel="noopener">Chrome Web Store</a><a href="https://venkatanarayanamallineni.github.io/TuneRover-site/" target="_blank" rel="noopener">Site</a></div></div><div class="vis"><figure><img loading="lazy" decoding="async" src="img/tunerover/5-light.webp" alt="Light mode: a star chart with constellations behind the same golden record"></figure></div></section>
+</template>
+<template id="case-ames">
+  <span class="label">Data · Live · Nov 2026</span>
+  <h3 id="cf-title">Ames, Iowa, <em>Season of Cyclones</em></h3>
+  <section class="row"><div class="txt"><span class="n">01 · The question</span><h4>Did COVID, students or football change how Ames buys?</h4><p>679,287 Ames liquor purchases, Jan 2016 to Oct 2026, $106.9M in all. SQL in DuckDB, Tableau Public, refreshed monthly through n8n and Docker with 7 checks.</p><p class="myrole"><b>My role</b> Solo analyst. Data pipeline, validation, analysis, dashboard and the story.</p></div><div class="vis"><figure><img loading="lazy" decoding="async" src="img/ames-dashboard.webp" alt="Ames dashboard: the season leaf and headline numbers"></figure></div></section>
+  <section class="row flip"><div class="txt"><span class="n">02 · The big picture</span><h4>Volume peaked in 2021. Now it's below 2018.</h4><p>Ames now buys 85% of the liters it did in 2019. Prices rose about 30% while buyers traded down to cheaper tiers and smaller bottles. Value tier went from 44% to 52% of liters.</p></div><div class="vis"><figure><img loading="lazy" decoding="async" src="img/ames-liters-per-student.webp" alt="Ames spirits liters per enrolled ISU student per month, Spring and Fall, 2017 to 2026, peaking in 2021"></figure></div></section>
+  <section class="row"><div class="txt"><span class="n">03 · Stores</span><h4>More stores, but each one sells less.</h4><p>Stores buying spirits grew from 26 to 43, and liters per store fell 47%. Summer months sell 73% of school months, so students set the rhythm, not the trend.</p></div><div class="vis"><figure><img loading="lazy" decoding="async" src="img/ames-stores-by-year.webp" alt="Ames stores buying spirits by year, from 26 in 2017 to 43 in 2026"></figure></div></section>
+  <section class="row flip"><div class="txt"><span class="n">04 · Game week</span><h4>Sales jump Wed to Fri before a home game.</h4><p>About 14% more liters on the days before a home game, compared with normal same weekdays. The Iowa game brings the biggest jump. A +153% "lift" turned out to be a weekday effect, so it was thrown out, along with 3 other tempting links that didn't hold.</p><div class="links"><a href="https://public.tableau.com/views/AmesIowa/Story" target="_blank" rel="noopener">Live dashboard</a></div></div><div class="vis"><figure class="story"><img loading="lazy" decoding="async" src="img/ames/story.webp" alt="The full Ames Season of Cyclones dashboard on one page"></figure></div></section>
+</template>
+<template id="case-res">
+  <span class="label">Research · MIS 599 Creative Component · Finished Nov 2026</span>
+  <h3 id="cf-title">What AI decides, <em>when you build with it</em></h3>
+  <section class="row"><div class="txt"><span class="n">01 · The question</span><h4>How much do the AI's suggestions shape what ships?</h4><p>When someone with no research or tech background builds with AI, how much do its suggestions decide the features, and can the builder explain them afterward?</p><p class="myrole"><b>My role</b> Builder, researcher and subject. I built Cynergy with AI, then read the research after.</p></div><div class="vis"><figure><img loading="lazy" decoding="async" src="img/research/01-gift.webp" alt="Slide: the gist of my prompt, we need returning users, and what came back in version 1"></figure></div></section>
+  <section class="row flip"><div class="txt"><span class="n">02 · The study</span><h4>One build, read against the research.</h4><p>An exploratory case study informed by Design Science Research. My full build record, plus 7 usable answers from other AI-built teams (12 asked, 8 replied). Features changed across three versions.</p></div><div class="vis"><figure><img loading="lazy" decoding="async" src="img/research/02-versions.webp" alt="Slide: features changed over three versions"></figure></div></section>
+  <section class="row"><div class="txt"><span class="n">03 · The loop</span><h4>Each yes fixed one problem. Together, a habit loop.</h4><p>One prompt, "we need returning users", brought back streaks, points, badges, coupons and a random daily bonus. I said no to a habit streak. It came back on the meal log. The pieces formed cue, routine, reward, and I only saw it after reading the research.</p></div><div class="vis"><figure><img loading="lazy" decoding="async" src="img/research/03-loop.webp" alt="Slide: each piece was a separate yes, together a loop"></figure></div></section>
+  <section class="row flip"><div class="txt"><span class="n">04 · What it missed</span><h4>It said everything worked.</h4><p>The AI wrote the app's own prompts and I never read them: a random seed passed off as personal, guessed menus when a scrape failed, allergies as one prompt line. My own testing found more than five problems, including an exposed API key and a login that took any email.</p></div><div class="vis"><figure><img loading="lazy" decoding="async" src="img/research/04-missed.webp" alt="Slide: it said everything worked, it missed these"></figure></div></section>
+  <section class="row"><div class="txt"><span class="n">05 · Across teams</span><h4>Prior knowledge was the filter.</h4><p>Builders with experience caught the AI's mistakes. The rest found out after something broke.</p></div><div class="vis"><figure><img loading="lazy" decoding="async" src="img/research/05-filter.webp" alt="Slide: prior knowledge was the filter"></figure></div></section>
+  <section class="row flip"><div class="txt"><span class="n">06 · The note I wish I had</span><h4>Five checks before you ship an AI-built app.</h4><ol class="check"><li>Set a starting point and an endpoint before the chat starts.</li><li>Write what the tool may and may not suggest.</li><li>Only keep features you can explain.</li><li>Have a second reviewer check the live app: keys, login, data access.</li><li>Give the tool roles that question you, knowing they may still drift toward your view.</li></ol></div><div class="vis"><figure><img loading="lazy" decoding="async" src="img/research/06-note.webp" alt="Slide: the note I wish I had"></figure></div></section>
+  <section class="row"><div class="txt"><span class="n">07 · The answer</span><h4>I chose the goal. The AI chose the features.</h4><p>Did I choose this? The goal, yes. The features, mostly the AI. The loop and the hidden problems, nobody.</p><p class="meta-line">One build, seven teams, 33 slides, presented at the oral exam.</p><div class="chips"><span class="num">Behavioral design</span><span class="num">AI-assisted dev</span><span class="num">Dark patterns</span><span class="num">Security testing</span><span class="num">Case study</span></div></div><div class="vis"><figure><img loading="lazy" decoding="async" src="img/research/07-choose.webp" alt="Slide: did I choose this"></figure></div></section>
+</template>
+<template id="case-chat">
+  <span class="label">AI · Own project · Runs locally</span>
+  <h3 id="cf-title">Dining Chat, <em>an AI for ISU dining questions</em></h3>
+  <section class="row"><div class="txt"><span class="n">01 · The problem</span><h4>What's open, and what's for dinner?</h4><p>Finding what's open or on the menu means digging through pages.</p><p class="myrole"><b>My role</b> Solo. Requirements, prompts and tests.</p></div><div class="vis"><figure><img loading="lazy" decoding="async" src="img/dining-chat.webp" alt="Dining Chat answering a dinner question from the published menu"></figure></div></section>
+  <section class="row full"><div class="txt"><span class="n">02 · How it works</span><h4>Answers only from the real menus.</h4><p>It answers only from the published menus and hours, and every answer is checked against the source, so it never invents a dish. It runs on your own laptop, and the code is on GitHub for anyone to use.</p><p class="meta-line">Unofficial. Not made or endorsed by Iowa State University or ISU Dining.</p><div class="links"><a href="https://github.com/Venkatanarayanamallineni/Diningchat" target="_blank" rel="noopener">Code on GitHub</a></div></div></section>
+</template>
+<template id="case-dmaic">
+  <span class="label">Business analysis · DMAIC · Nov 2026</span>
+  <h3 id="cf-title">Clean data, DMAIC, <em>the numbers behind the Ames dashboard</em></h3>
+  <section class="row"><div class="txt"><span class="n">01 · The problem</span><h4>Wrong totals that nobody notices.</h4><p>The state's part files repeat rows, its download links break and its category codes changed meaning in 2016. Any of it can quietly put wrong totals on a dashboard.</p><p class="myrole"><b>My role</b> Solo. Defined, measured, found the root causes, fixed them, set the controls and automated the refresh. DMAIC, SQL in DuckDB, a Python run script, n8n and Docker.</p></div><div class="vis"><figure class="diag"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 270" role="img" aria-label="Monthly refresh: Iowa zips, Ames prefilter from 5.5 GB to 137 MB, DuckDB ETL with full-row dedupe, 7 checks, then Tableau on pass or stop on fail. Runs in n8n and Docker."><rect width="780" height="270" rx="14" fill="#0e0e0d"/><defs><marker id="ah5a5650" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5a5650"/></marker><marker id="ah6fbcae" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#6fbcae"/></marker><marker id="ahc4514a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c4514a"/></marker></defs><text x="20" y="34" font-family="Geist Mono, ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.6" fill="#8c877f">MONTHLY REFRESH · n8n + DOCKER</text><rect x="20" y="104" width="112" height="58" rx="9" fill="#161514" stroke="#34312d" stroke-width="1.3"/><text x="76.0" y="129.7" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="12" fill="#c3bdb4">Iowa zips</text><text x="76.0" y="144.7" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="12" fill="#c3bdb4">one per year</text><path d="M132 133 L156 133" stroke="#5a5650" stroke-width="1.4" fill="none" marker-end="url(#ah5a5650)"/><rect x="158" y="104" width="118" height="58" rx="9" fill="#161514" stroke="#34312d" stroke-width="1.3"/><text x="217.0" y="129.7" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="12" fill="#c3bdb4">Ames prefilter</text><text x="217.0" y="144.7" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="12" fill="#c3bdb4">5.5 GB → 137 MB</text><path d="M276 133 L300 133" stroke="#5a5650" stroke-width="1.4" fill="none" marker-end="url(#ah5a5650)"/><rect x="302" y="104" width="140" height="58" rx="9" fill="#2a2213" stroke="#e3b04b" stroke-width="1.3"/><text x="372.0" y="122.8" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#f1e6d0">DuckDB ETL</text><text x="372.0" y="136.8" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#f1e6d0">full-row dedupe</text><text x="372.0" y="150.8" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#f1e6d0">categories by period</text><path d="M442 133 L466 133" stroke="#5a5650" stroke-width="1.4" fill="none" marker-end="url(#ah5a5650)"/><rect x="468" y="104" width="104" height="58" rx="9" fill="#2a2213" stroke="#e3b04b" stroke-width="1.3"/><text x="520.0" y="129.7" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="12" fill="#f1e6d0">7 checks</text><text x="520.0" y="144.7" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="12" fill="#f1e6d0">PASS / FAIL</text><path d="M572 124 C596 124 596 66 620 66" stroke="#6fbcae" stroke-width="1.4" fill="none" marker-end="url(#ah6fbcae)"/><path d="M572 142 C596 142 596 204 620 204" stroke="#c4514a" stroke-width="1.4" fill="none" marker-end="url(#ahc4514a)"/><rect x="622" y="40" width="140" height="54" rx="9" fill="#122522" stroke="#6fbcae" stroke-width="1.3"/><text x="692.0" y="56.9" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#d6efe9">PASS: Tableau</text><text x="692.0" y="70.8" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#d6efe9">679,287 rows</text><text x="692.0" y="84.8" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#d6efe9">$106,874,885</text><rect x="622" y="178" width="140" height="52" rx="9" fill="#2a1311" stroke="#c4514a" stroke-width="1.3"/><text x="692.0" y="200.8" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#f0d6d3">FAIL: n8n stops</text><text x="692.0" y="214.8" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#f0d6d3">last good data stays</text><text x="20" y="250" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11.5" fill="#6e6962">Every table ties out to the dollar. A normal month only re-reads the new 2026 zip.</text></svg></figure></div></section>
+  <section class="row flip"><div class="txt"><span class="n">02 · The result</span><h4>1,148,819 copies out. 7 checks keep them out.</h4><p>Duplicates went from 4.47% of 25.7M rows to zero, about 44,650 DPMO down to 0. Every refresh ties out to the dollar, and a bad one never reaches Tableau.</p></div><div class="vis"><div class="dm-bars" role="img" aria-label="Duplicate rate: 4.47 percent before, 0 percent after">
+    <div class="dm-bar"><span>Before</span><span class="tr"><span class="fl" style="width:89.4%"></span></span><b>4.47%</b></div>
+    <div class="dm-bar"><span>After</span><span class="tr"><span class="fl zero"></span></span><b>0%</b></div>
+    <small>Duplicate rows as a share of all 25,728,535 rows. Scale tops out at 5%.</small>
+  </div><table class="tbl">
+    <thead><tr><th>Metric</th><th>Before</th><th>After</th></tr></thead>
+    <tbody>
+      <tr><td>Duplicate rows</td><td>1,148,819 (4.47%)</td><td>0</td></tr>
+      <tr><td>DPMO</td><td>~44,650</td><td>0</td></tr>
+      <tr><td>Checks that stop a refresh</td><td>none</td><td>7</td></tr>
+      <tr><td>Category codes checked by period</td><td>no</td><td>yes</td></tr>
+      <tr><td>Refresh</td><td>by hand</td><td>n8n + Docker</td></tr>
+      <tr><td>Ames rows</td><td>n/a</td><td>679,287</td></tr>
+      <tr><td>Ames sales</td><td>n/a</td><td>$106,874,885</td></tr>
+      <tr><td>Date range</td><td>n/a</td><td>Jan 2016 to Oct 2026</td></tr>
+    </tbody>
+  </table></div></section>
+  <section class="row full"><div class="txt"><span class="n">03 · Define to Control</span><h4>The five steps, with receipts.</h4><div class="dm-list">
+  <details class="dm" data-setu="dm-d"><summary><i>D</i><span><b>Define</b>The problem, goal and scope</span></summary>
+  <ul class="pts">
+    <li><b>Problem:</b> Iowa ships each year in part files, and some parts repeat the same rows. A bad load counts rows twice and the dashboard shows wrong totals with no warning. The source also changes: links break, formats change, category codes get reused.</li>
+    <li><b>Goal:</b> every refresh matches the cleaned source on dollars, liters and row count. A bad refresh never reaches Tableau.</li>
+    <li><b>Scope:</b> Ames stores by store number, since old rows have a blank city. Jan 2016 to the latest month Iowa posted, plus ISU football games and enrollment.</li>
+  </ul>
+  </details>
+  <details class="dm" data-setu="dm-m"><summary><i>M</i><span><b>Measure</b>Duplicates, broken links, a 2016 code shift</span></summary>
+  <span class="label">First build</span>
+  <ul class="pts">
+    <li>25,728,535 raw rows across 40+ files.</li>
+    <li>1,148,819 exact duplicates: a 4.47% defect rate, about 44,650 DPMO. 2022 and 2025 each had one full copy file.</li>
+    <li>3,427 rows shared an invoice and item but had different quantities. I checked samples. Real lines, so they stayed.</li>
+    <li>Football file: 8 wrong window lengths, 1 year typo, some windows overlapping on the same day.</li>
+  </ul>
+  <span class="label">Automated rebuild</span>
+  <ul class="pts">
+    <li>Source links broke: the old API is gone, the new CSV link returns 0 bytes, the JSON zip comes back corrupt. Only the manual download works.</li>
+    <li>Formats changed between years: CSV parts in 2019, JSON lines in 2026.</li>
+    <li>Iowa shifted category codes by one slot on 2016-08-27. 33 codes have two names, and about 12,500 earlier rows carry codes that mean something else today.</li>
+    <li>For 2019, filtering by city alone missed 54 rows ($3,404) that the store number filter keeps.</li>
+  </ul>
+  </details>
+  <details class="dm" data-setu="dm-a"><summary><i>A</i><span><b>Analyze</b>5 Whys to two root causes</span></summary>
+  <ol class="check">
+    <li>Totals would be wrong because rows were counted twice, or labeled with the wrong category.</li>
+    <li>Rows doubled because part files overlapped. Labels were wrong because codes changed meaning in 2016.</li>
+    <li>The state exports in parts with copies, and reused codes without a new column.</li>
+    <li>Nothing caught it: files were stacked and joined with no checks, and the category check trusted the code.</li>
+    <li>The right tests: a full-row match for duplicates, and one name per code inside each coding period, with the name as the source of truth.</li>
+  </ol>
+  </details>
+  <details class="dm" data-setu="dm-i"><summary><i>I</i><span><b>Improve</b>The fixes, then automation</span></summary>
+  <ul class="pts">
+    <li>Dedupe on the full row, not invoice plus item.</li>
+    <li>Filter by store number to keep old blank-city rows.</li>
+    <li>Football: one row per game, nearest game wins on overlapping days.</li>
+    <li>Categories: keep the name as given, check codes per coding period.</li>
+    <li><b>Automated:</b> zips go in a drop folder. n8n runs an Ames prefilter (5.5 GB of zips down to 137 MB), then the DuckDB ETL in Docker, then the checks.</li>
+  </ul>
+  </details>
+  <details class="dm" data-setu="dm-c"><summary><i>C</i><span><b>Control</b>7 checks, fail rule, monthly runbook</span></summary>
+  <span class="label">7 checks that stop the refresh</span>
+  <ol class="check">
+    <li>Dollar totals match in all tables.</li>
+    <li>No null sale dates.</li>
+    <li>No rows lost in the typing step.</li>
+    <li>One name per category code, per coding period.</li>
+    <li>No exact duplicate rows left.</li>
+    <li>One game per date, so the football join can't double count.</li>
+    <li>No year lost more than 1% of its rows vs the last good run.</li>
+  </ol>
+  <ul class="pts">
+    <li><b>Warning only:</b> months with no ISU headcount (enrollment data starts in 2017).</li>
+    <li><b>Fail rule:</b> any FAIL and no outputs are written. Tableau keeps the last good version, and n8n stops with the reason.</li>
+    <li><b>New Ames store found:</b> the prefilter warns, then one full rebuild runs.</li>
+  </ul>
+  <span class="label">Monthly runbook</span>
+  <ol class="check">
+    <li>Download the new 2026 zip from data.iowa.gov into the drop folder.</li>
+    <li>Start Docker, open n8n, run the workflow.</li>
+    <li>Red stop: read the FAIL line, fix the source. Nothing was published.</li>
+    <li>All pass: refresh the Tableau extracts.</li>
+    <li>Save to Tableau Public, push the repo.</li>
+  </ol>
+  </details>
+  </div><p class="meta-line">Next: push outputs to Google Sheets so Tableau Public refreshes on its own.</p>
+  <div class="chips"><span class="num">DMAIC</span><span class="num">5 Whys</span><span class="num">Root cause</span><span class="num">Data validation</span><span class="num">SQL</span><span class="num">n8n</span><span class="num">Docker</span><span class="num">Tableau</span></div>
+  <div class="links"><a href="https://public.tableau.com/views/AmesIowa/Story" target="_blank" rel="noopener">Live dashboard</a></div>
+</div></section>
+</template>
+<template id="case-map">
+  <span class="label">Business analysis · MIS 538 · Team of 4</span>
+  <h3 id="cf-title">Process maps, <em>as-is to to-be for an investor-matching startup</em></h3>
+  <section class="row"><div class="txt"><span class="n">01 · The problem</span><h4>No shared picture of how work flowed.</h4><p>A startup that matches founders with investors ran sales, marketing and partnerships without a map. We drew 3 core processes, a Business Model Canvas, a stakeholder map and a KPI list: lead conversion, retention, marketing ROI.</p><p class="myrole"><b>My role</b> Team of 4. Process mapping, analysis and recommendations.</p></div><div class="vis"><figure class="diag"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 470" role="img" aria-label="As-is and to-be sales process with five changes highlighted"><rect width="780" height="470" rx="14" fill="#0e0e0d"/><defs><marker id="ah5a5650" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5a5650"/></marker><marker id="ahe3b04b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#e3b04b"/></marker><marker id="ah4a4741" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4a4741"/></marker></defs><text x="20" y="34" font-family="Geist Mono, ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.6" fill="#8c877f">AS-IS · SALES AND MARKETING</text><rect x="20" y="50" width="104" height="50" rx="9" fill="#161514" stroke="#34312d" stroke-width="1.3"/><text x="72.0" y="71.7" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="12" fill="#c3bdb4">Facebook ads</text><text x="72.0" y="86.7" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="12" fill="#c3bdb4">+ email scraping</text><path d="M124 75 L145 75" stroke="#5a5650" stroke-width="1.4" fill="none" marker-end="url(#ah5a5650)"/><rect x="148" y="50" width="104" height="50" rx="9" fill="#161514" stroke="#34312d" stroke-width="1.3"/><text x="200.0" y="79.2" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="12" fill="#c3bdb4">Contact lead</text><path d="M252 75 L273 75" stroke="#5a5650" stroke-width="1.4" fill="none" marker-end="url(#ah5a5650)"/><rect x="276" y="50" width="104" height="50" rx="9" fill="#161514" stroke="#34312d" stroke-width="1.3"/><text x="328.0" y="79.2" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="12" fill="#c3bdb4">Demo call</text><path d="M380 75 L401 75" stroke="#5a5650" stroke-width="1.4" fill="none" marker-end="url(#ah5a5650)"/><rect x="404" y="50" width="104" height="50" rx="9" fill="#161514" stroke="#34312d" stroke-width="1.3"/><text x="456.0" y="79.2" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="12" fill="#c3bdb4">Startup report</text><path d="M508 75 L529 75" stroke="#5a5650" stroke-width="1.4" fill="none" marker-end="url(#ah5a5650)"/><rect x="532" y="50" width="104" height="50" rx="9" fill="#161514" stroke="#34312d" stroke-width="1.3"/><text x="584.0" y="71.7" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="12" fill="#c3bdb4">Pitch and</text><text x="584.0" y="86.7" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="12" fill="#c3bdb4">payment</text><path d="M636 75 L657 75" stroke="#5a5650" stroke-width="1.4" fill="none" marker-end="url(#ah5a5650)"/><rect x="660" y="50" width="104" height="50" rx="9" fill="#161514" stroke="#34312d" stroke-width="1.3"/><text x="712.0" y="79.2" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="12" fill="#c3bdb4">Closed</text><text x="20" y="150" font-family="Geist Mono, ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.6" fill="#e3b04b">TO-BE · 5 CHANGES</text><rect x="20" y="166" width="104" height="50" rx="9" fill="#2a2213" stroke="#e3b04b" stroke-width="1.3"/><text x="72.0" y="180.8" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#f1e6d0">Ads, email</text><text x="72.0" y="194.8" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#f1e6d0">+ LinkedIn</text><text x="72.0" y="208.8" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#f1e6d0">Navigator</text><circle cx="122" cy="168" r="10" fill="#e3b04b"/><text x="122" y="172" text-anchor="middle" font-family="Geist Mono, ui-monospace, Menlo, monospace" font-size="11" font-weight="600" fill="#0a0a09">1</text><path d="M124 191 L145 191" stroke="#e3b04b" stroke-width="1.4" fill="none" marker-end="url(#ahe3b04b)"/><rect x="148" y="166" width="104" height="50" rx="9" fill="#2a2213" stroke="#e3b04b" stroke-width="1.3"/><text x="200.0" y="187.7" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="12" fill="#f1e6d0">Qualify: SaaS,</text><text x="200.0" y="202.7" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="12" fill="#f1e6d0">tech, robotics?</text><circle cx="250" cy="168" r="10" fill="#e3b04b"/><text x="250" y="172" text-anchor="middle" font-family="Geist Mono, ui-monospace, Menlo, monospace" font-size="11" font-weight="600" fill="#0a0a09">2</text><path d="M252 191 L273 191" stroke="#e3b04b" stroke-width="1.4" fill="none" marker-end="url(#ahe3b04b)"/><rect x="276" y="166" width="104" height="50" rx="9" fill="#2a2213" stroke="#e3b04b" stroke-width="1.3"/><text x="328.0" y="187.7" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="12" fill="#f1e6d0">Demo call</text><text x="328.0" y="202.7" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="12" fill="#f1e6d0">+ CS analyst</text><circle cx="378" cy="168" r="10" fill="#e3b04b"/><text x="378" y="172" text-anchor="middle" font-family="Geist Mono, ui-monospace, Menlo, monospace" font-size="11" font-weight="600" fill="#0a0a09">3</text><path d="M380 191 L401 191" stroke="#e3b04b" stroke-width="1.4" fill="none" marker-end="url(#ahe3b04b)"/><rect x="404" y="166" width="104" height="50" rx="9" fill="#2a2213" stroke="#e3b04b" stroke-width="1.3"/><text x="456.0" y="187.7" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="12" fill="#f1e6d0">Report score</text><text x="456.0" y="202.7" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="12" fill="#f1e6d0">70% or more?</text><circle cx="506" cy="168" r="10" fill="#e3b04b"/><text x="506" y="172" text-anchor="middle" font-family="Geist Mono, ui-monospace, Menlo, monospace" font-size="11" font-weight="600" fill="#0a0a09">4</text><path d="M508 191 L529 191" stroke="#e3b04b" stroke-width="1.4" fill="none" marker-end="url(#ahe3b04b)"/><rect x="532" y="166" width="104" height="50" rx="9" fill="#2a2213" stroke="#e3b04b" stroke-width="1.3"/><text x="584.0" y="187.7" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="12" fill="#f1e6d0">Hot, warm</text><text x="584.0" y="202.7" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="12" fill="#f1e6d0">or cold?</text><circle cx="634" cy="168" r="10" fill="#e3b04b"/><text x="634" y="172" text-anchor="middle" font-family="Geist Mono, ui-monospace, Menlo, monospace" font-size="11" font-weight="600" fill="#0a0a09">5</text><path d="M636 191 L657 191" stroke="#e3b04b" stroke-width="1.4" fill="none" marker-end="url(#ahe3b04b)"/><rect x="660" y="166" width="104" height="50" rx="9" fill="#161514" stroke="#34312d" stroke-width="1.3"/><text x="712.0" y="195.2" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="12" fill="#c3bdb4">Closed</text><path d="M200.0 216 L200.0 254" stroke="#4a4741" stroke-width="1.4" fill="none" marker-end="url(#ah4a4741)" stroke-dasharray="4 4"/><rect x="140" y="256" width="120" height="40" rx="9" fill="#111110" stroke="#26241f" stroke-width="1.3"/><text x="200.0" y="272.9" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#8c877f">Not a fit:</text><text x="200.0" y="286.9" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#8c877f">remove lead</text><path d="M456.0 216 L456.0 254" stroke="#4a4741" stroke-width="1.4" fill="none" marker-end="url(#ah4a4741)" stroke-dasharray="4 4"/><rect x="396" y="256" width="120" height="40" rx="9" fill="#111110" stroke="#26241f" stroke-width="1.3"/><text x="456.0" y="272.9" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#8c877f">Under 70%: tips,</text><text x="456.0" y="286.9" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#8c877f">retry in 6 months</text><path d="M584.0 216 L584.0 254" stroke="#4a4741" stroke-width="1.4" fill="none" marker-end="url(#ah4a4741)" stroke-dasharray="4 4"/><rect x="524" y="256" width="120" height="40" rx="9" fill="#111110" stroke="#26241f" stroke-width="1.3"/><text x="584.0" y="272.9" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#8c877f">Cold: pain-point</text><text x="584.0" y="286.9" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#8c877f">questions first</text><text x="20" y="348" font-family="Geist Mono, ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.6" fill="#8c877f">PARTNERSHIPS · MOSTLY UNCHANGED</text><rect x="20" y="364" width="104" height="42" rx="9" fill="#111110" stroke="#26241f" stroke-width="1.3"/><text x="72.0" y="381.9" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#8c877f">Find VC</text><text x="72.0" y="395.9" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#8c877f">analysts</text><path d="M124 385 L145 385" stroke="#4a4741" stroke-width="1.4" fill="none" marker-end="url(#ah4a4741)"/><rect x="148" y="364" width="104" height="42" rx="9" fill="#111110" stroke="#26241f" stroke-width="1.3"/><text x="200.0" y="381.9" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#8c877f">Message</text><text x="200.0" y="395.9" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#8c877f">sequence</text><path d="M252 385 L273 385" stroke="#4a4741" stroke-width="1.4" fill="none" marker-end="url(#ah4a4741)"/><rect x="276" y="364" width="104" height="42" rx="9" fill="#111110" stroke="#26241f" stroke-width="1.3"/><text x="328.0" y="388.9" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#8c877f">Meeting</text><path d="M380 385 L401 385" stroke="#4a4741" stroke-width="1.4" fill="none" marker-end="url(#ah4a4741)"/><rect x="404" y="364" width="104" height="42" rx="9" fill="#111110" stroke="#26241f" stroke-width="1.3"/><text x="456.0" y="388.9" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#8c877f">Thesis fit?</text><path d="M508 385 L529 385" stroke="#4a4741" stroke-width="1.4" fill="none" marker-end="url(#ah4a4741)"/><rect x="532" y="364" width="104" height="42" rx="9" fill="#111110" stroke="#26241f" stroke-width="1.3"/><text x="584.0" y="388.9" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#8c877f">Sign SLA</text><path d="M636 385 L657 385" stroke="#4a4741" stroke-width="1.4" fill="none" marker-end="url(#ah4a4741)"/><rect x="660" y="364" width="104" height="42" rx="9" fill="#111110" stroke="#26241f" stroke-width="1.3"/><text x="712.0" y="388.9" text-anchor="middle" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11" fill="#8c877f">Onboard</text><text x="20" y="446" font-family="Geist, Segoe UI, system-ui, sans-serif" font-size="11.5" fill="#6e6962">Redrawn summary of a 100+ step as-is and to-be map. MIS 538, team of 4.</text></svg></figure></div></section>
+  <section class="row full"><div class="txt"><span class="n">02 · What we found</span><h4>3 gaps, 5 changes.</h4><span class="label">The gaps</span><ul class="pts">
+    <li>Ads cost a lot for the leads they brought in.</li>
+    <li>Investor engagement was weak once first contact was made.</li>
+    <li>Unqualified leads were taking up sales time.</li>
+  </ul><span class="label">The changes</span><ol class="check"><li>Qualify leads on the demo call.</li><li>Live input into reports.</li><li>Sort leads into hot, warm and cold.</li><li>Structured LinkedIn outreach.</li><li>A standard process for vetting VCs.</li></ol><div class="chips"><span class="num">As-is / to-be</span><span class="num">Process mapping</span><span class="num">Business Model Canvas</span><span class="num">KPIs</span><span class="num">Stakeholders</span></div></div></section>
+</template>
+<nav class="chapters" aria-label="Sections">
+  <a href="#top" data-sec="top"><span>Start</span></a><a href="#proof" data-sec="proof"><span>Proof</span></a><a href="#work" data-sec="work"><span>Projects</span></a><a href="#path" data-sec="path"><span>Path</span></a><a href="#how" data-sec="how"><span>How I work</span></a><a href="#contact" data-sec="contact"><span>Contact</span></a>
+</nav>
+<a class="cue" href="#proof" aria-label="Scroll to the next section"><span>Scroll</span><i></i></a>
+<canvas id="chain" aria-hidden="true"></canvas>
+<button class="setu" id="setu" type="button" aria-label="Setu, the rock. Press him to hear a line.">
+  <svg viewBox="0 0 200 170" aria-hidden="true">
+    <defs><clipPath id="setu-clip"><path d="M24 148 L18 116 L38 88 L56 56 L90 26 L128 20 L154 40 L174 70 L188 106 L184 142 L158 158 L96 162 Z"/></clipPath></defs>
+    <g class="legs">
+      <g class="leg l"><path d="M86 150 L84 192" stroke="#151A23" stroke-width="4" stroke-linecap="round"/><path d="M0 0"/><path d="M70 197 Q72 186 84 189 Q92 191 91 197 Z" fill="#C8102E" stroke="#151A23" stroke-width="3" stroke-linejoin="round"/></g>
+      <g class="leg r"><path d="M116 150 L118 192" stroke="#151A23" stroke-width="4" stroke-linecap="round"/><path d="M0 0"/><path d="M111 197 Q110 191 118 189 Q130 186 132 197 Z" fill="#C8102E" stroke="#151A23" stroke-width="3" stroke-linejoin="round"/></g>
+    </g>
+    <g class="rock" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M24 148 L18 116 L38 88 L56 56 L90 26 L128 20 L154 40 L174 70 L188 106 L184 142 L158 158 L96 162 Z" fill="#5E6E86"/>
+      <g clip-path="url(#setu-clip)">
+        <path d="M56 56 L90 26 L128 20 L118 44 L84 52 Z" fill="#A9B8CC"/>
+        <path d="M38 88 L56 56 L84 52 L70 84 Z" fill="#8C9DB5"/>
+        <path d="M128 20 L154 40 L174 70 L150 92 L142 58 L118 44 Z" fill="#46546B"/>
+        <path d="M150 92 L174 70 L188 106 L166 118 Z" fill="#3A475C"/>
+        <path d="M18 116 L38 88 L70 84 L60 130 L24 148 Z" fill="#6B7C95"/>
+        <path d="M166 118 L188 106 L184 142 L158 158 L144 136 Z" fill="#4C5A72"/>
+      </g>
+      <path d="M118 44 L142 58 L150 92 M150 92 L166 118 L144 136 M118 44 L84 52" fill="none" stroke="#151A23" stroke-width="3.5"/>
+      <path d="M24 148 L18 116 L38 88 L56 56 L90 26 L128 20 L154 40 L174 70 L188 106 L184 142 L158 158 L96 162 Z" fill="none" stroke="#151A23" stroke-width="6"/>
+      <g class="eye"><ellipse cx="86" cy="84" rx="6.2" ry="8.6" fill="#10141C"/><circle cx="88.4" cy="80.6" r="2.4" fill="#fff"/></g>
+      <g class="eye"><ellipse cx="120" cy="84" rx="6.2" ry="8.6" fill="#10141C"/><circle cx="122.4" cy="80.6" r="2.4" fill="#fff"/></g>
+      <path d="M89 101 Q103 110 117 101" fill="none" stroke="#10141C" stroke-width="3.4" stroke-linecap="round"/>
+    </g>
+  </svg>
+</button>
+<div class="bub" id="bub" role="status" aria-live="polite"></div>
+<footer><div class="wrap foot"><span>Venkat Mallineni · Ames, Iowa · 2026</span><span id="found" hidden></span></div></footer>
+<button class="pause" id="pauseStars" type="button" aria-pressed="false">Pause stars</button>
+<script src="stars.js" defer></script>
+<script src="cases.js" defer></script>
+
+<script>
+  // copy the email address
+  document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>{
+    navigator.clipboard&&navigator.clipboard.writeText(b.dataset.copy).then(()=>{b.textContent='Copied';document.dispatchEvent(new Event('stars:hop'));setTimeout(()=>b.textContent='Copy',1500);});
+  }));
+</script>
+</body>
+</html>

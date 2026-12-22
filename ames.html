@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ames Sales · Venkat Mallineni</title>
+<meta name="description" content="Ten years of Ames liquor purchases, football weeks and students, in one Tableau story.">
+<meta property="og:title" content="Ames Sales · Venkat Mallineni">
+<meta property="og:description" content="Ten years of Ames liquor purchases, football weeks and students, in one Tableau story.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="cases.css">
+</head>
+<body class="case-solo">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="brand" href="index.html">Venkat Mallineni</a><nav aria-label="Main"><a href="index.html#work">Work</a><a class="hide-sm" href="index.html#path">Path</a><a href="index.html#contact">Contact</a><a class="btn gold sm" href="resume.pdf" download>Resume</a></nav></div></header>
+<main id="main">
+<div class="cf-wrap open page-mode" id="casefile" data-theme="ames">
+  <article class="cf" aria-labelledby="cf-title">
+    <a class="cf-close" href="index.html#work"><i aria-hidden="true">←</i> All work</a>
+    <div class="cf-world" aria-hidden="true"></div>
+    <div id="cfBody">
+  <span class="label">Data · Live · Nov 2026</span>
+  <h3 id="cf-title" class="pg-title">Ames, Iowa, <em>Season of Cyclones</em></h3>
+  <section class="row"><div class="txt"><span class="n">01 · The question</span><h4>Did COVID, students or football change how Ames buys?</h4><p>679,287 Ames liquor purchases, Jan 2016 to Oct 2026, $106.9M in all. SQL in DuckDB, Tableau Public, refreshed monthly through n8n and Docker with 7 checks.</p><p class="myrole"><b>My role</b> Solo analyst. Data pipeline, validation, analysis, dashboard and the story.</p></div><div class="vis"><figure><img loading="lazy" decoding="async" src="img/ames-dashboard.webp" alt="Ames dashboard: the season leaf and headline numbers"></figure></div></section>
+  <section class="row flip"><div class="txt"><span class="n">02 · The big picture</span><h4>Volume peaked in 2021. Now it's below 2018.</h4><p>Ames now buys 85% of the liters it did in 2019. Prices rose about 30% while buyers traded down to cheaper tiers and smaller bottles. Value tier went from 44% to 52% of liters.</p></div><div class="vis"><figure><img loading="lazy" decoding="async" src="img/ames-liters-per-student.webp" alt="Ames spirits liters per enrolled ISU student per month, Spring and Fall, 2017 to 2026, peaking in 2021"></figure></div></section>
+  <section class="row"><div class="txt"><span class="n">03 · Stores</span><h4>More stores, but each one sells less.</h4><p>Stores buying spirits grew from 26 to 43, and liters per store fell 47%. Summer months sell 73% of school months, so students set the rhythm, not the trend.</p></div><div class="vis"><figure><img loading="lazy" decoding="async" src="img/ames-stores-by-year.webp" alt="Ames stores buying spirits by year, from 26 in 2017 to 43 in 2026"></figure></div></section>
+  <section class="row flip"><div class="txt"><span class="n">04 · Game week</span><h4>Sales jump Wed to Fri before a home game.</h4><p>About 14% more liters on the days before a home game, compared with normal same weekdays. The Iowa game brings the biggest jump. A +153% "lift" turned out to be a weekday effect, so it was thrown out, along with 3 other tempting links that didn't hold.</p><div class="links"><a href="https://public.tableau.com/views/AmesIowa/Story" target="_blank" rel="noopener">Live dashboard</a></div></div><div class="vis"><figure class="story"><img loading="lazy" decoding="async" src="img/ames/story.webp" alt="The full Ames Season of Cyclones dashboard on one page"></figure></div></section>
+</div>
+  </article>
+</div>
+</main>
+<footer><div class="wrap">Venkat Mallineni · Ames, Iowa</div></footer>
+<script src="cases.js" defer></script>
+</body>
+</html>

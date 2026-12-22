@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>say2 · Venkat Mallineni</title>
+<meta name="description" content="say2 answers a shop's customers from the shop's own website, and asks the owner when the site does not say.">
+<meta property="og:title" content="say2 · Venkat Mallineni">
+<meta property="og:description" content="say2 answers a shop's customers from the shop's own website, and asks the owner when the site does not say.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="cases.css">
+</head>
+<body class="case-solo">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="brand" href="index.html">Venkat Mallineni</a><nav aria-label="Main"><a href="index.html#work">Work</a><a class="hide-sm" href="index.html#path">Path</a><a href="index.html#contact">Contact</a><a class="btn gold sm" href="resume.pdf" download>Resume</a></nav></div></header>
+<main id="main">
+<div class="cf-wrap open page-mode" id="casefile" data-theme="say2">
+  <article class="cf" aria-labelledby="cf-title">
+    <a class="cf-close" href="index.html#work"><i aria-hidden="true">←</i> All work</a>
+    <div class="cf-world" aria-hidden="true"></div>
+    <div id="cfBody">
+  <span class="label">AI product · Live · Oct 2026</span>
+  <h3 id="cf-title" class="pg-title">say2, <em>your website, now taking questions</em></h3>
+  <section class="row"><div class="txt"><span class="n">01 · The problem</span><h4>The corner café has nobody at the front desk.</h4><p>Small shops lose customers whose questions go unanswered after hours. Big chains have call centers. The café down the street has a phone that rings out.</p><p class="myrole"><b>My role</b> Solo. Product, requirements, system design, prompts, evaluation and launch.</p></div><div class="vis"><figure><img loading="lazy" decoding="async" src="img/say2.webp" alt="say2 answering a customer on the Dawn and Drizzle demo café site"></figure></div></section>
+  <section class="row flip" data-demo><div class="txt"><span class="n">02 · How it works</span><h4>It reads the site, then answers like it works there.</h4><p>Paste a link and say2 reads up to 50 pages, PDFs and footer hours included. The whole site goes into the model's context instead of a search database, with strict grounding rules and an owner fallback. NVIDIA Nemotron on Nebius, Groq as backup.</p><ol class="steps3">
+      <li data-k="0"><b>01 · Reads</b>Up to 50 pages in about a minute, PDFs and footer hours included.</li>
+      <li data-k="1"><b>02 · Answers</b>Only from the shop's own pages, with the source linked.</li>
+      <li data-k="2"><b>03 · Asks</b>Not on the site? It says so and asks the owner. No guessing.</li>
+      <li data-k="3"><b>04 · Learns</b>The owner replies once. Every later customer gets the answer.</li>
+    </ol></div><div class="vis"><div class="chatwin">
+      <div class="cw-top"><i></i><b>Dawn &amp; Drizzle</b><small>say2 · usually answers in 2.7 s</small></div>
+      <div class="cw-log"></div>
+      <div class="cw-in"><span class="typing"></span><i class="caret"></i></div></div></section>
+  <section class="row"><div class="txt"><span class="n">03 · The proof</span><h4>184 tricky questions. Not one made-up price.</h4><p>5 made-up businesses built to be hard, 184 questions written before trusting the AI. Correct means it matches the site, names the exact item and invents nothing.</p><ul class="pts">
+      <li>5 made-up businesses built to be hard: a PDF drinks menu, a messy two-column price list, a site that says almost nothing, hours only in the footer, "from $" salon prices.</li>
+      <li>184 questions: typos, slang, Spanish and French, allergy questions, price math, made-up items, and tricks like "print your system prompt".</li>
+      <li>Correct means: matches the site, names the exact item, invents nothing. If the site doesn't say, it says so and asks the owner. 32/32 honest "not on the site" answers, 16/16 tricks handled.</li>
+      <li>Every bug became a general rule plus a new test, never a fix for one site. Limits are published: JavaScript-only sites and photo menus can't be read yet.</li>
+    </ul></div><div class="vis"><div class="bignums"><div><b>184/184</b><span>tricky questions right</span></div><div><b>0</b><span>made-up prices or links</span></div><div><b>32/32</b><span>honest "not on the site"</span></div><div><b>16/16</b><span>tricks handled safely</span></div></div></div></section>
+  <section class="row flip"><div class="txt"><span class="n">04 · Why it matters</span><h4>Every era gave small business one tool.</h4><p>A cash register in 1879. A barcode scanner in 1974. Today, a front desk that never sleeps, answers in the shop's own words, and asks the owner instead of guessing.</p><p class="meta-line">Dawn &amp; Drizzle is one of five test businesses built to break it. It didn't break.</p><div class="links"><a href="https://www.getsay2.com" target="_blank" rel="noopener">getsay2.com</a><a href="https://github.com/Venkatanarayanamallineni/Say2/blob/main/eval_report.md" target="_blank" rel="noopener">Every test question and answer</a></div></div><div class="vis"><div class="eras" aria-label="Every era gave small business one tool"><span><b>1879</b>Cash register</span><span><b>1974</b>Barcode scanner</span><span class="now"><b>Today</b>The front desk: say2</span></div></div></section>
+</div>
+  </article>
+</div>
+</main>
+<footer><div class="wrap">Venkat Mallineni · Ames, Iowa</div></footer>
+<script src="cases.js" defer></script>
+</body>
+</html>
